@@ -1,2 +1,17 @@
 \subsection{Traslados (P-07)}
-\pendiente
+
+\begin{center}
+\small
+\begin{tabular}{|L{2.9cm}|L{13.2cm}|}
+\hline
+\rowcolor{cabecera}\textbf{Atributo} & \textbf{RF-02}\\ \hline
+Nombre & Registrar traslados entre locales\\ \hline
+Descripción & El sistema deberá restar el producto del origen cuando el chofer lo recoge, dejarlo ``en camino'' sin que ningún local pueda venderlo y sumar en el destino lo que se contó al recibir (R5). Si llegan menos, deberá dejar la diferencia como pendiente y avisar a Elvia ese mismo día (sección 7).\\ \hline
+Actor & Salida: [Marcos o el chofer]. Llegada: quien recibe y cuenta en el destino (R5).\\ \hline
+Entradas y salidas & Entradas, al salir: producto, lote y vencimiento (si lleva), cantidad, origen, destino, fecha y hora, quién entrega y qué chofer lleva. Al llegar: cantidad contada, fecha y hora, y quién recibió. Salidas: existencia de cada local, cantidad en camino, diferencia pendiente y aviso a Elvia. La lista de datos es propuesta del grupo, según lo que faltó en el incidente de la sección 7.\\ \hline
+Precondiciones y postcondiciones & Antes: la sucursal pidió el producto, el origen tiene cantidad suficiente, el bodeguero lo separó (sección 2) y no hay un conteo físico de esa categoría en el local (R7). Después: el destino suma solo lo que llegó; los que faltan no se borran ni regresan solos al origen.\\ \hline
+Prioridad & Alta. En 2025 se perdieron 19 de 208 traslados, casi 1 de cada 11 (sección 3), y en el incidente tardaron tres semanas en notar que faltaban 3 envases (sección 7).\\ \hline
+Criterio de verificación & Con 100 envases en Quevedo y 10 en Valencia (existencias inventadas para la prueba), salen 30: quedan 70, 30 en camino y 10. Llegan 27: quedan 70, 0 en camino, 37 y 3 pendientes. La suma siempre da 110, nadie puede vender los 30 mientras viajan y a Elvia le llega el aviso de los 3 ese mismo día.\\ \hline
+Por confirmar & \textquestiondown{}La salida la registra Marcos o el chofer, y quién lo hace si sale de una sucursal? \textquestiondown{}Alguien aprueba el pedido antes de que salga? \textquestiondown{}Quién investiga la diferencia y en cuánto tiempo? \textquestiondown{}Quieren anotar algo más, como el estado de los envases?\\ \hline
+\end{tabular}
+\end{center}
