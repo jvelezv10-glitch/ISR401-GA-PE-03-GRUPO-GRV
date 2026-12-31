@@ -1,10 +1,28 @@
 \section{Introducción}\label{sec:introduccion}
 
 \subsection{Propósito}
-\pendiente
+La gente va a ese local porque ahí la asesoran, pero casi todo ese conocimiento lo tiene la cajera con experiencia. El vendedor nuevo calcula que tarda de 5 a 10 minutos buscando en catálogos cuando le preguntan algo técnico. Además, los clientes piden las cosas con nombres locales, y el sistema actual busca por código. También pasa que alguien compra, se va y tiene que regresar porque le faltó una pieza~\cite{pvia2026}. Este documento especifica los requisitos de PVIA para resolver esos problemas.
 
 \subsection{Alcance}
-\pendiente
+El vendedor podrá buscar un producto por código, por nombre técnico o por como lo pide el cliente. El sistema le mostrará las características, el precio y la existencia. Si la palabra puede referirse a varios productos, el sistema le hará preguntas para llegar al correcto. También sugerirá complementos, por ejemplo, un filtro cuando se vende una bomba. La IA solo sugiere y el vendedor decide. Aparte de eso, PVIA registra ventas y proformas, controla el inventario y genera reportes.
+
+Quedan fuera del sistema:
+\begin{itemize}
+	\item la contabilidad, los impuestos y la nómina;
+	\item los créditos a clientes;
+	\item la publicidad en redes;
+	\item los trabajos de campo, como instalaciones o pozos;
+	\item la corrección y la anulación de facturas.
+\end{itemize}
+
+PVIA no cambia un producto por otro sin que el vendedor lo confirme. El local se queda con su sistema contable y PVIA trabaja junto a él. La facturación electrónica con el SRI sigue pendiente de hablar con el dueño.
 
 \subsection{Definiciones y abreviaturas}
-\pendiente
+\begin{description}
+	\item[Automático:] puede ser un presostato, un contactor o un relé. Es la palabra más confusa, porque son tres productos distintos.
+	\item[Vela:] nombre que le dan al seccionador, que sirve para cortar o aislar un circuito.
+	\item[Bomba bala:] bomba sumergible, delgada y alargada, que se mete en el pozo.
+	\item[Cable gemelo:] dos conductores pegados en paralelo.
+	\item[TTU:] tipo de cable con aislamiento resistente a la humedad, que se usa en instalaciones subterráneas.
+	\item[Cable encauchetado:] cable flexible con varios conductores dentro de una cubierta de caucho o plástico.
+\end{description}
