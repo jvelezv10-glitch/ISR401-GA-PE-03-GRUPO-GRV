@@ -1,0 +1,49 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot,es-tabla]{babel}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\definecolor{cabecera}{RGB}{220,232,222}
+\setlist{nosep}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\pendiente}{\textit{En elaboración.}}
+
+\begin{document}
+
+\begin{center}
+	{\large\bfseries GA-TL-04: atributos y estructura del ERS según IEEE 29148}\\[3pt]
+	Caso: sistema de gestión de inventarios de Agroinsumos La Guaba\\[3pt]
+	Ingeniería de Requerimientos (ISR-401), paralelo B, UTEQ\\
+	Grupo GRV: Gilces Carranza José Ignacio, Robinson Espinoza Jeanpierre, Vélez Vinces Jostin Gustavo
+\end{center}
+
+\section{Secciones del ERS}
+\input{secciones/1-secciones-ers}
+
+\section{Requisitos con ocho atributos}
+\input{secciones/2-vencimientos}
+\input{secciones/2-traslados}
+\input{secciones/2-ajustes}
+
+\section{Requisitos no funcionales}
+\input{secciones/3-sin-internet}
+\input{secciones/3-pantalla}
+
+\section{Requisitos en sintaxis EARS}
+\input{secciones/4-ears}
+
+\section{Declaración de uso de inteligencia artificial}
+\input{secciones/5-declaracion-ia}
+
+\end{document}
