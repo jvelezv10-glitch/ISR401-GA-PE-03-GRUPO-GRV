@@ -1,8 +1,16 @@
 \section{Requisitos funcionales}\label{sec:rf}
 
+Los requisitos parten de los veinte requisitos funcionales de la entrega 2 del PFC de PVIA~\cite{pvia2026}. Se mantienen sus identificadores. Los que juntaban dos acciones se separaron, y los nuevos se numeran desde RF-21.
+
 \begin{longtable}{|C{1.4cm}|L{7.1cm}|L{3.2cm}|L{3.0cm}|}
 \hline
 \rowcolor{cabecera}\textbf{ID} & \textbf{Requisito} & \textbf{Fuente} & \textbf{Verificación}\\ \hline
 \endhead
-RF-01 & \pendiente & & \\ \hline
+RF-01 & Cuando el vendedor digite el código de un producto, el sistema deberá mostrar su existencia y su precio. & CAJ-01, OBS-01 & Digitar un código registrado y comparar los datos mostrados con los guardados. \\ \hline
+RF-12 & Cuando el vendedor registre una proforma, el sistema deberá generarla con los productos, las cantidades, el precio según el tipo de cliente (final, integrador o especial), la fecha, el nombre del cliente, el total y los días de validez, sin descontar existencias. & CAJ-01, ADM-01. Fecha, nombre, total y validez: propuesta del grupo & Generar una proforma y revisar que tenga todos los datos y que la existencia no cambie. \\ \hline
+RF-14 & Cuando el vendedor consulte un producto, el sistema deberá mostrar la cantidad disponible para la venta con su unidad de despacho. & ADM-01, Q-AD01, INV-01 & Consultar un producto que se vende por metros y otro por unidades. \\ \hline
+RF-17 & Cuando el propietario consulte las ventas de un cliente, el sistema deberá mostrar su historial de compras y el valor que se le ha facturado. & ADM-01, Q-AD10 & Comparar el reporte con las ventas registradas de un cliente. \\ \hline
+RF-21 & Si el código digitado no existe, el sistema deberá avisar que no lo encontró y permitir corregirlo o buscar por nombre. & Propuesta del grupo & Digitar un código que no existe y revisar el aviso y las dos opciones. \\ \hline
+RF-22 & Cuando el vendedor confirme una proforma, el sistema deberá enviarla a la impresora de oficina del local. & CAJ-01, ADM-01, RE-04. Momento de impresión: propuesta del grupo & Confirmar una proforma y revisar que se imprima. \\ \hline
+RF-23 & Cuando la gerente o el propietario consulte la rotación de un mes, el sistema deberá mostrar cuánto se movió cada producto y cuáles llevan meses sin venderse. & ADM-01 & Comparar el reporte con los movimientos registrados del mes. \\ \hline
 \end{longtable}

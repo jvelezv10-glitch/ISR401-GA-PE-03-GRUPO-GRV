@@ -18,13 +18,15 @@ Grupo GRV:
 
 ## Cómo compilar
 
-- Compilador: pdfLaTeX, con TeX Live, MiKTeX u Overleaf.
+- Compilador: pdfLaTeX y BibTeX, con TeX Live, MiKTeX u Overleaf.
 - Archivo principal: `main.tex`.
 - Dependencias: paquetes incluidos en la instalación completa de TeX Live o MiKTeX.
 
 Desde la carpeta `GA-PE-03/`:
 
 ```bash
+pdflatex main
+bibtex main
 pdflatex main
 pdflatex main
 ```
