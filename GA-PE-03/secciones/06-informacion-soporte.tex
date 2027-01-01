@@ -1,16 +1,27 @@
 \section{Información de soporte}\label{sec:soporte}
 
-\subsection{Diagrama entidad-relación}
-\pendiente
+\input{secciones/06-1-entidad-relacion}
 
 \subsection{DFD de nivel 0}
-\pendiente
+
+La Figura~\ref{fig:dfd0} muestra a PVIA como un solo proceso y los datos que intercambia con cada persona o sistema externo. La IA recibe la consulta técnica sin datos del cliente (RNF-05). Los diagramas usan la notación de Gane y Sarson.
+
+\begin{figure}[H]
+\centering
+\resizebox{\textwidth}{!}{\input{figuras/dfd-0}}
+\caption{DFD de nivel 0 de PVIA.}
+\label{fig:dfd0}
+\end{figure}
 
 \subsection{DFD de nivel 1}
-\pendiente
 
-\subsection{Tabla de coherencia}
-\pendiente
+La Figura~\ref{fig:dfd1} divide a PVIA en cinco procesos y cinco almacenes de datos. Registrar una venta descuenta existencias; generar una proforma no las cambia (RF-12). Las personas, los sistemas y los almacenes se repiten para que las líneas no se crucen. La flecha que llega a un almacén indica que el proceso escribe en él, y la que sale, que lo lee.
 
-\subsection{Inconsistencias encontradas y su resolución}
-\pendiente
+\begin{figure}[H]
+\centering
+\resizebox{\textwidth}{!}{\input{figuras/dfd-1}}
+\caption{DFD de nivel 1 de PVIA.}
+\label{fig:dfd1}
+\end{figure}
+
+\input{secciones/06-4-coherencia}

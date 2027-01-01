@@ -1,0 +1,30 @@
+% DFD de nivel 0 de PVIA. Notación de Gane y Sarson. Fuente editable (TikZ).
+\begin{tikzpicture}[
+	>=Latex,
+	externo/.style={draw, fill=gray!12, align=center, text width=2.2cm, inner sep=3pt, font=\footnotesize},
+	proceso/.style={draw, thick, rounded corners=7pt, fill=cabecera, align=center, text width=2.3cm, font=\small},
+	almacen/.style={align=left, text width=2.5cm, inner sep=3pt, font=\footnotesize},
+	flujo/.style={->, semithick},
+	dato/.style={font=\scriptsize, align=center, above, inner sep=1.5pt}]
+	\node[proceso, minimum height=9.2cm] (p) at (0,0) {\textbf{0}\\[4pt] PVIA};
+	\node[externo, minimum height=1.5cm] at (-7.0,3.6) {Vendedor y cajera};
+	\draw[flujo] (-5.75,4.02) -- node[dato] {Producto que busca,\\datos de la venta o proforma} (-1.3,4.02);
+	\draw[flujo] (-1.3,3.12) -- node[dato] {Precio, existencia, ficha técnica,\\sugerencias y total} (-5.75,3.12);
+	\node[externo, minimum height=1.5cm] at (-7.0,1.2) {Digitador};
+	\draw[flujo] (-5.75,1.62) -- node[dato] {Datos de productos, nombres\\locales y mercadería que llega} (-1.3,1.62);
+	\draw[flujo] (-1.3,0.72) -- node[dato] {Confirmación y existencias\\actualizadas} (-5.75,0.72);
+	\node[externo, minimum height=1.5cm] at (-7.0,-1.2) {Gerente};
+	\draw[flujo] (-5.75,-0.78) -- node[dato] {Mes que quiere revisar} (-1.3,-0.78);
+	\draw[flujo] (-1.3,-1.68) -- node[dato] {Reporte de rotación} (-5.75,-1.68);
+	\node[externo, minimum height=1.5cm] at (-7.0,-3.6) {Propietario};
+	\draw[flujo] (-5.75,-3.18) -- node[dato] {Cliente o mes que quiere\\revisar y conteo físico} (-1.3,-3.18);
+	\draw[flujo] (-1.3,-4.08) -- node[dato] {Ventas por cliente, rotación\\y existencias} (-5.75,-4.08);
+	\node[externo, minimum height=1.5cm] at (7.0,2.9) {Servicio de IA};
+	\draw[flujo] (5.75,3.32) -- node[dato] {Sugerencias de complementos\\y productos equivalentes} (1.3,3.32);
+	\draw[flujo] (1.3,2.42) -- node[dato] {Consulta técnica y\\datos del catálogo} (5.75,2.42);
+	\node[externo, minimum height=1.5cm] at (7.0,0) {Sistema contable};
+	\draw[flujo] (5.75,0.42) -- node[dato] {Precios y datos de clientes} (1.3,0.42);
+	\draw[flujo] (1.3,-0.48) -- node[dato] {Venta registrada} (5.75,-0.48);
+	\node[externo, minimum height=1.5cm] at (7.0,-2.9) {Impresora};
+	\draw[flujo] (1.3,-2.90) -- node[dato] {Comprobante o proforma} (5.75,-2.90);
+\end{tikzpicture}

@@ -1,0 +1,107 @@
+% DFD de nivel 1 de PVIA. Notación de Gane y Sarson. Fuente editable (TikZ).
+\begin{tikzpicture}[
+	>=Latex,
+	externo/.style={draw, fill=gray!12, align=center, text width=2.2cm, inner sep=3pt, font=\footnotesize},
+	proceso/.style={draw, thick, rounded corners=7pt, fill=cabecera, align=center, text width=2.3cm, font=\small},
+	almacen/.style={align=left, text width=2.5cm, inner sep=3pt, font=\footnotesize\linespread{0.9}\selectfont},
+	flujo/.style={->, semithick},
+	dato/.style={font=\scriptsize, align=center, above, inner sep=1.5pt}]
+
+	% Proceso 1
+	\node[proceso, minimum height=2.46cm] at (0,-1.23) {\textbf{1}\\[2pt] Buscar producto};
+	\node[externo, minimum height=1.10cm] at (-7.3,-0.61) {Vendedor y cajera};
+	\draw[flujo] (-6.05,-0.43) -- node[dato] {Producto que busca} (-1.3,-0.43);
+	\draw[flujo] (-1.3,-0.97) -- node[dato] {Precio, existencia y ficha técnica} (-6.05,-0.97);
+	\node[externo, minimum height=1.10cm] at (-7.3,-1.85) {Servicio de IA};
+	\draw[flujo] (-6.05,-1.67) -- node[dato] {Productos equivalentes} (-1.3,-1.67);
+	\draw[flujo] (-1.3,-2.21) -- node[dato] {Consulta técnica y catálogo} (-6.05,-2.21);
+	\node[almacen] at (4.85,-0.61) {\textbf{D1} Productos};
+	\draw (6.3,-0.20) -- (3.45,-0.20) -- (3.45,-1.03) -- (6.3,-1.03);
+	\draw[<-, semithick] (1.3,-0.61) -- (3.45,-0.61);
+	\node[almacen] at (4.85,-1.84) {\textbf{D2} Existencias y movimientos};
+	\draw (6.3,-1.43) -- (3.45,-1.43) -- (3.45,-2.26) -- (6.3,-2.26);
+	\draw[<-, semithick] (1.3,-1.84) -- (3.45,-1.84);
+
+	% Proceso 2
+	\node[proceso, minimum height=4.18cm] at (0,-4.97) {\textbf{2}\\[2pt] Registrar venta};
+	\node[externo, minimum height=1.10cm] at (-7.3,-3.51) {Vendedor y cajera};
+	\draw[flujo] (-6.05,-3.33) -- node[dato] {Datos de la venta} (-1.3,-3.33);
+	\draw[flujo] (-1.3,-3.87) -- node[dato] {Total y sugerencias} (-6.05,-3.87);
+	\node[externo, minimum height=1.10cm] at (-7.3,-4.78) {Servicio de IA};
+	\draw[flujo] (-6.05,-4.60) -- node[dato] {Complementos} (-1.3,-4.60);
+	\draw[flujo] (-1.3,-5.14) -- node[dato] {Consulta técnica y catálogo} (-6.05,-5.14);
+	\node[externo, minimum height=0.66cm] at (-7.3,-5.82) {Sistema contable};
+	\draw[flujo] (-1.3,-5.92) -- node[dato] {Venta registrada} (-6.05,-5.92);
+	\node[externo, minimum height=0.66cm] at (-7.3,-6.65) {Impresora};
+	\draw[flujo] (-1.3,-6.75) -- node[dato] {Comprobante} (-6.05,-6.75);
+	\node[almacen] at (4.85,-3.40) {\textbf{D1} Productos};
+	\draw (6.3,-2.99) -- (3.45,-2.99) -- (3.45,-3.81) -- (6.3,-3.81);
+	\draw[<-, semithick] (1.3,-3.40) -- (3.45,-3.40);
+	\node[almacen] at (4.85,-4.45) {\textbf{D2} Existencias y movimientos};
+	\draw (6.3,-4.04) -- (3.45,-4.04) -- (3.45,-4.86) -- (6.3,-4.86);
+	\draw[<->, semithick] (1.3,-4.45) -- (3.45,-4.45);
+	\node[almacen] at (4.85,-5.49) {\textbf{D3} Clientes};
+	\draw (6.3,-5.08) -- (3.45,-5.08) -- (3.45,-5.90) -- (6.3,-5.90);
+	\draw[<-, semithick] (1.3,-5.49) -- (3.45,-5.49);
+	\node[almacen] at (4.85,-6.54) {\textbf{D4} Ventas};
+	\draw (6.3,-6.13) -- (3.45,-6.13) -- (3.45,-6.95) -- (6.3,-6.95);
+	\draw[->, semithick] (1.3,-6.54) -- (3.45,-6.54);
+
+	% Proceso 3
+	\node[proceso, minimum height=2.58cm] at (0,-8.77) {\textbf{3}\\[2pt] Generar proforma};
+	\node[externo, minimum height=1.10cm] at (-7.3,-8.23) {Vendedor y cajera};
+	\draw[flujo] (-6.05,-8.05) -- node[dato] {Datos de la proforma} (-1.3,-8.05);
+	\draw[flujo] (-1.3,-8.59) -- node[dato] {Total} (-6.05,-8.59);
+	\node[externo, minimum height=0.66cm] at (-7.3,-9.52) {Impresora};
+	\draw[flujo] (-1.3,-9.62) -- node[dato] {Proforma} (-6.05,-9.62);
+	\node[almacen] at (4.85,-7.91) {\textbf{D1} Productos};
+	\draw (6.3,-7.50) -- (3.45,-7.50) -- (3.45,-8.32) -- (6.3,-8.32);
+	\draw[<-, semithick] (1.3,-7.91) -- (3.45,-7.91);
+	\node[almacen] at (4.85,-8.77) {\textbf{D3} Clientes};
+	\draw (6.3,-8.36) -- (3.45,-8.36) -- (3.45,-9.18) -- (6.3,-9.18);
+	\draw[<-, semithick] (1.3,-8.77) -- (3.45,-8.77);
+	\node[almacen] at (4.85,-9.63) {\textbf{D5} Proformas};
+	\draw (6.3,-9.22) -- (3.45,-9.22) -- (3.45,-10.04) -- (6.3,-10.04);
+	\draw[<->, semithick] (1.3,-9.63) -- (3.45,-9.63);
+
+	% Proceso 4
+	\node[proceso, minimum height=3.32cm] at (0,-12.14) {\textbf{4}\\[2pt] Actualizar catálogo e inventario};
+	\node[externo, minimum height=1.10cm] at (-7.3,-11.11) {Digitador};
+	\draw[flujo] (-6.05,-10.93) -- node[dato] {Productos, nombres, mercadería} (-1.3,-10.93);
+	\draw[flujo] (-1.3,-11.47) -- node[dato] {Confirmación y existencias} (-6.05,-11.47);
+	\node[externo, minimum height=1.10cm] at (-7.3,-12.36) {Propietario};
+	\draw[flujo] (-6.05,-12.18) -- node[dato] {Conteo físico} (-1.3,-12.18);
+	\draw[flujo] (-1.3,-12.72) -- node[dato] {Existencias} (-6.05,-12.72);
+	\node[externo, minimum height=0.66cm] at (-7.3,-13.39) {Sistema contable};
+	\draw[flujo] (-6.05,-13.49) -- node[dato] {Precios y datos de clientes} (-1.3,-13.49);
+	\node[almacen] at (4.85,-11.03) {\textbf{D1} Productos};
+	\draw (6.3,-10.62) -- (3.45,-10.62) -- (3.45,-11.44) -- (6.3,-11.44);
+	\draw[<->, semithick] (1.3,-11.03) -- (3.45,-11.03);
+	\node[almacen] at (4.85,-12.14) {\textbf{D2} Existencias y movimientos};
+	\draw (6.3,-11.73) -- (3.45,-11.73) -- (3.45,-12.55) -- (6.3,-12.55);
+	\draw[<->, semithick] (1.3,-12.14) -- (3.45,-12.14);
+	\node[almacen] at (4.85,-13.25) {\textbf{D3} Clientes};
+	\draw (6.3,-12.84) -- (3.45,-12.84) -- (3.45,-13.66) -- (6.3,-13.66);
+	\draw[->, semithick] (1.3,-13.25) -- (3.45,-13.25);
+
+	% Proceso 5
+	\node[proceso, minimum height=3.44cm] at (0,-15.94) {\textbf{5}\\[2pt] Generar reportes};
+	\node[externo, minimum height=1.10cm] at (-7.3,-15.08) {Gerente};
+	\draw[flujo] (-6.05,-14.90) -- node[dato] {Mes que quiere revisar} (-1.3,-14.90);
+	\draw[flujo] (-1.3,-15.44) -- node[dato] {Reporte de rotación} (-6.05,-15.44);
+	\node[externo, minimum height=1.10cm] at (-7.3,-16.80) {Propietario};
+	\draw[flujo] (-6.05,-16.62) -- node[dato] {Cliente o mes} (-1.3,-16.62);
+	\draw[flujo] (-1.3,-17.16) -- node[dato] {Ventas por cliente y rotación} (-6.05,-17.16);
+	\node[almacen] at (4.85,-14.65) {\textbf{D1} Productos};
+	\draw (6.3,-14.24) -- (3.45,-14.24) -- (3.45,-15.06) -- (6.3,-15.06);
+	\draw[<-, semithick] (1.3,-14.65) -- (3.45,-14.65);
+	\node[almacen] at (4.85,-15.51) {\textbf{D2} Existencias y movimientos};
+	\draw (6.3,-15.10) -- (3.45,-15.10) -- (3.45,-15.92) -- (6.3,-15.92);
+	\draw[<-, semithick] (1.3,-15.51) -- (3.45,-15.51);
+	\node[almacen] at (4.85,-16.37) {\textbf{D3} Clientes};
+	\draw (6.3,-15.96) -- (3.45,-15.96) -- (3.45,-16.78) -- (6.3,-16.78);
+	\draw[<-, semithick] (1.3,-16.37) -- (3.45,-16.37);
+	\node[almacen] at (4.85,-17.23) {\textbf{D4} Ventas};
+	\draw (6.3,-16.82) -- (3.45,-16.82) -- (3.45,-17.64) -- (6.3,-17.64);
+	\draw[<-, semithick] (1.3,-17.23) -- (3.45,-17.23);
+\end{tikzpicture}

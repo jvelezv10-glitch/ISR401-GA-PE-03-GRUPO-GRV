@@ -13,7 +13,7 @@ Grupo GRV:
 
 - `main.tex`: archivo principal.
 - `secciones/`: capítulos del documento.
-- `figuras/`: logos de la carátula.
+- `figuras/`: logos de la carátula y fuentes editables de los DFD en TikZ (`dfd-0.tex` y `dfd-1.tex`).
 - `referencias.bib`: referencias.
 
 ## Cómo compilar
