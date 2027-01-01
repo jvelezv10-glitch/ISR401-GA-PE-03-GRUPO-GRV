@@ -8,4 +8,31 @@ Los valores que no salieron de las entrevistas se marcan como propuesta del grup
 \endhead
 RNF-01 & Cuando el vendedor confirme una búsqueda, el sistema deberá mostrar el resultado en un máximo de 2 segundos. & RE-05, CAJ-01, CAJ-02. Límite de 2 segundos: propuesta del grupo, por validar & Medir el tiempo desde que se confirma la búsqueda hasta que sale el resultado. \\ \hline
 RNF-02 & El sistema deberá hacer una copia de respaldo automática cada día, después de las 18:00. & ADM-01 (RF-19 de la entrega 2). Frecuencia y hora: propuesta del grupo, por validar & Revisar que exista una copia con la fecha de cada día y una hora posterior a las 18:00. \\ \hline
+RNF-03 & El sistema deberá permitir el ingreso solo al personal del local, cada uno con su propio usuario y con las funciones de su rol (Tabla~\ref{tab:roles}). & ADM-01, RF-18 de la entrega 2 & Entrar con un usuario de cada rol y revisar qué funciones aparecen; intentar entrar sin usuario. \\ \hline
+RNF-04 & El sistema deberá mostrar el historial de compras de un cliente solo al propietario. & RE-03, ADM-01 & Buscar el historial con el usuario del vendedor y revisar que no pueda verlo. \\ \hline
+RNF-05 & Cuando el sistema envíe una consulta a la IA, deberá mandar solo la consulta técnica y los datos del catálogo, sin el nombre ni los datos del cliente. & EXT-01, RE-03 & Revisar el contenido enviado en una consulta hecha durante una venta. \\ \hline
+RNF-06 & El sistema deberá cifrar las copias de respaldo. & Propuesta del grupo & Intentar abrir una copia sin la clave. \\ \hline
+RNF-07 & Cuando un usuario consulte o cambie datos de un cliente, el sistema deberá registrar quién lo hizo. & Propuesta del grupo & Cambiar un dato y revisar que quede el usuario que lo cambió. \\ \hline
+RNF-08 & El sistema deberá permitir que un vendedor nuevo, con 15 minutos de explicación, termine sin ayuda al menos 4 de 5 tareas y responda una consulta técnica en menos de 2 minutos. & OBN-01 (2 minutos). Los demás valores: propuesta del grupo & Prueba con 5 personas que no conozcan el sistema, con el tiempo medido y anotando dónde se traban. \\ \hline
+RNF-09 & El sistema deberá permitir buscar un producto y hacer una proforma usando solo el teclado. & CAJ-02 & Hacer las dos tareas sin usar el ratón. \\ \hline
+RNF-10 & Si se pierde la conexión a internet durante una venta, el sistema deberá avisar y guardar lo que ya estaba ingresado. & Propuesta del grupo & Cortar la conexión a mitad de una venta y revisar el aviso y los datos. \\ \hline
+RNF-11 & Mientras no haya conexión a internet, el sistema deberá permitir buscar productos, registrar la venta e imprimir la proforma, con las sugerencias de la IA apagadas. & Propuesta del grupo & Hacer las tres tareas sin conexión y revisar que no salgan sugerencias. \\ \hline
+RNF-12 & Cuando vuelva la conexión, el sistema deberá pasar las ventas pendientes al sistema contable una sola vez, sin duplicarlas. & RE-01. No duplicar: propuesta del grupo & Registrar ventas sin conexión, recuperarla y contar las que llegaron. \\ \hline
 \end{longtable}
+
+\begin{table}[H]
+\centering
+\caption{Funciones de cada rol en PVIA.}
+\label{tab:roles}
+\vspace{4pt}
+\begin{tabular}{|L{3.6cm}|L{11.2cm}|}
+\hline
+\rowcolor{cabecera}\textbf{Rol} & \textbf{Qué puede hacer}\\ \hline
+Cajera y vendedor & Buscar productos, ver precios y existencias, registrar ventas y sacar proformas.\\ \hline
+Digitador & Mantener el catálogo con los datos técnicos y los nombres que usa la gente, y registrar la mercadería que llega.\\ \hline
+Gerente & Ver el reporte de rotación para saber qué reponer.\\ \hline
+Propietario & Ver la rotación y las ventas por cliente, y controlar las existencias.\\ \hline
+\end{tabular}
+\end{table}
+
+Los técnicos de campo y los clientes no entran al sistema.
