@@ -1,3 +1,29 @@
 \section{Atributos de calidad}\label{sec:calidad}
 
-\pendiente
+Los números de la tabla son propuesta del grupo.
+
+\begin{center}
+\begin{tabular}{|L{2.3cm}|L{4.3cm}|L{5.2cm}|L{2.5cm}|}
+\hline
+\rowcolor{cabecera}\textbf{Atributo} & \textbf{Valor que debe cumplir} & \textbf{Cómo se mide} & \textbf{Requisito}\\ \hline
+Rapidez & 2 segundos como máximo en 95 de cada 100 búsquedas. & Hacer 100 búsquedas en la computadora del local y tomar el tiempo. & RE-05, RF-01, RNF-01\\ \hline
+Seguridad & 0 accesos a funciones que no son de su rol. & Entrar con cada rol e intentar abrir lo que no le toca. & RNF-03 (RF-18 de la entrega 2)\\ \hline
+Facilidad de uso & 4 de 5 tareas sin ayuda, con 15 minutos de explicación. & Probar con 5 personas que no conozcan el sistema. & RF-03, RNF-08, RNF-09\\ \hline
+Confiabilidad & 0 ventas guardadas perdidas y una copia diaria que sí se pueda recuperar. & Registrar 20 ventas, cortar el internet, apagar el equipo y revisar que sigan las 20. También restaurar una copia. & RF-11, RNF-02 (RF-19 de la entrega 2)\\ \hline
+\end{tabular}
+\end{center}
+
+El atributo más importante es la rapidez. La cajera casi siempre atiende sola y en hora pico tiene 2 o 3 clientes esperando (CAJ-01). Si buscar en PVIA demora, va a dejar de usarlo y seguirá de memoria, como hoy.
+
+\subsection{Datos del cliente}
+
+Para proteger los datos del cliente (RE-03), en una venta solo se piden los que hacen falta:
+
+\begin{itemize}
+	\item nombre o razón social, y cédula o RUC;
+	\item tipo de cliente, para saber qué precio le toca;
+	\item correo, para mandarle la factura;
+	\item teléfono y dirección, solo si hacen falta, por ejemplo, para avisarle que llegó un pedido.
+\end{itemize}
+
+Si es una compra pequeña y el cliente no quiere factura con sus datos, la venta va como ``consumidor final''. La razón social se debe confirmar antes de cobrar, porque el propietario contó que se anulan facturas por ese error (ADM-01).
