@@ -1,2 +1,18 @@
 \subsection{Ajustes (P-09)}
-\pendiente
+
+\begin{center}
+\small
+\begin{tabular}{|L{2.9cm}|L{13.2cm}|}
+\hline
+\rowcolor{cabecera}\textbf{Atributo} & \textbf{RF-03}\\ \hline
+Nombre & Registrar y autorizar ajustes de inventario\\ \hline
+Descripción & Si un ajuste pasa de 5 unidades o de USD 50, el sistema deberá dejarlo pendiente hasta que Elvia lo apruebe (R6). Basta con que se cumpla una de las dos. Con 5 unidades o USD 50 justos no hace falta permiso.\\ \hline
+Actor & Registra: [personal autorizado, por definir] (P-09). Autoriza: Elvia (R6).\\ \hline
+Entradas y salidas & Entradas: producto, lote (si lleva), local, cantidad anterior y nueva, motivo (rotura, vencimiento, error de registro o pérdida), quién lo hizo, fecha y hora. Salidas: existencia nueva o ajuste pendiente y, si necesitó permiso, quién lo autorizó y cuándo. R6 solo exige el motivo; lo demás es propuesta del grupo, por lo que piden Elvia e Iván (sección 4).\\ \hline
+Precondiciones y postcondiciones & Antes: la persona entró con su usuario y eligió un motivo. Después: sin permiso, la existencia cambia de una vez; con permiso, no cambia hasta que Elvia apruebe. Nadie puede borrar un ajuste; un error se corrige con otro.\\ \hline
+Prioridad & Alta. En 2025 hubo correcciones sin explicación en los 12 conteos del año (sección 3).\\ \hline
+Criterio de verificación & Con costos inventados para la prueba: 3 unidades de USD 7 y 5 de USD 10 se aplican directo; 6 de USD 2 piden permiso por la cantidad y 2 de USD 30, por el valor; 1 unidad sin motivo no se guarda. Si Elvia rechaza el de 6, la existencia queda igual.\\ \hline
+Desacuerdo & Elvia no quiere que los vendedores vean los costos y Nube dice que así no saben si pasan de USD 50 (sección 11). Propuesta del grupo, por aceptar: al vendedor solo le sale ``necesita autorización'', sin el costo.\\ \hline
+Por confirmar & \textquestiondown{}Quiénes pueden registrar un ajuste y quién autoriza si Elvia no está? \textquestiondown{}Las roturas llevan foto y firma? \textquestiondown{}Los USD 50 son el total calculado con el costo? \textquestiondown{}Se suman dos ajustes del mismo día? \textquestiondown{}Se pueden vender las unidades mientras el ajuste está pendiente?\\ \hline
+\end{tabular}
+\end{center}
