@@ -1,16 +1,52 @@
 \section{Descripción general}\label{sec:descripcion}
 
 \subsection{Perspectiva del producto}
-\pendiente
+
+PVIA trabaja conectado con otros sistemas. El sistema contable que ya usa el local le pasa los precios y los clientes, y PVIA le devuelve la venta para que la facture. También se conecta con un servicio de IA para las sugerencias y con la impresora de oficina. Con el SRI se comunica el sistema contable; si PVIA lo hará directamente, falta decidirlo con el propietario.
 
 \subsection{Funciones principales}
-\pendiente
+
+\begin{itemize}
+	\item Buscar productos por código o por como los pide la gente.
+	\item Mostrar la ficha técnica y sugerir complementos o equivalentes.
+	\item Registrar ventas, proformas y pedidos de lo que está agotado.
+	\item Llevar el inventario.
+	\item Sacar reportes de ventas por cliente y de rotación.
+\end{itemize}
 
 \subsection{Características de los usuarios}
-\pendiente
+
+\begin{center}
+\begin{tabular}{|L{3.0cm}|L{11.8cm}|}
+\hline
+\rowcolor{cabecera}\textbf{Usuario} & \textbf{Uso y experiencia}\\ \hline
+Cajera & Conoce bien los productos y se sabe muchos precios de memoria. Ya usa el sistema actual.\\ \hline
+Vendedor nuevo & Lleva poco tiempo y todavía no domina el catálogo. Es el que más ayuda necesita.\\ \hline
+Digitador & Ingresa los productos y cuadra el inventario.\\ \hline
+Gerente & Ve los pedidos, la rotación y la reposición.\\ \hline
+Propietario & Sabe mucho del negocio y desconfía de que la IA asesore.\\ \hline
+\end{tabular}
+\end{center}
+
+La gerente y el digitador no fueron entrevistados, así que no se sabe qué tanto manejan la computadora.
 
 \subsection{Restricciones}
-\pendiente
+
+\begin{itemize}
+	\item PVIA tiene que convivir con el sistema contable actual (RE-01).
+	\item La IA sugiere y el vendedor decide (RE-02).
+	\item Hay que cumplir la Ley Orgánica de Protección de Datos Personales (RE-03).
+	\item Debe correr en la computadora y la impresora que ya tiene el local (RE-04).
+	\item La búsqueda tiene que ser inmediata (RE-05). El grupo propone un máximo de 2 segundos (RNF-01).
+	\item El equipo del PFC es de cuatro estudiantes y debe terminar en la semana 17 (RE-06).
+\end{itemize}
 
 \subsection{Suposiciones y dependencias}
-\pendiente
+
+\begin{itemize}
+	\item El sistema contable permite sacar los precios y los clientes, y recibir las ventas.
+	\item La cajera y el propietario tendrán tiempo para compartir lo que saben de los productos.
+	\item Alguien mantendrá el catálogo al día.
+	\item El internet sigue estable, como dijeron en las entrevistas.
+	\item La computadora del local soporta PVIA.
+\end{itemize}

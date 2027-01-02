@@ -1,15 +1,29 @@
 \section{Requisitos funcionales}\label{sec:rf}
 
-Los requisitos parten de los veinte requisitos funcionales de la entrega 2 del PFC de PVIA~\cite{pvia2026}. Se mantienen sus identificadores. Los que juntaban dos acciones se separaron, y los nuevos se numeran desde RF-21.
+Los requisitos parten de los veinte requisitos funcionales de la entrega 2 del PFC de PVIA~\cite{pvia2026}. Se mantienen sus identificadores. Los que juntaban dos acciones se separaron, y los nuevos se numeran desde RF-21. RF-18 y RF-19 pasaron a requisitos no funcionales (RNF-03 y RNF-02).
 
-\begin{longtable}{|C{1.4cm}|L{7.1cm}|L{3.2cm}|L{3.0cm}|}
+\begin{longtable}{|C{1.4cm}|L{6.0cm}|L{2.6cm}|L{4.7cm}|}
 \hline
 \rowcolor{cabecera}\textbf{ID} & \textbf{Requisito} & \textbf{Fuente} & \textbf{Verificación}\\ \hline
 \endhead
 RF-01 & Cuando el vendedor digite el código de un producto, el sistema deberá mostrar su existencia y su precio. & CAJ-01, OBS-01 & Digitar un código registrado y comparar los datos mostrados con los guardados. \\ \hline
+RF-02 & El sistema deberá organizar el catálogo por secciones físicas del local (bombas, automatización, luminarias y cables). & CAJ-01, OBS-01 & Entrar a ``bombas'' y revisar que salgan solo bombas; repetir con las otras secciones. \\ \hline
+RF-03 & Cuando el vendedor ingrese un término coloquial o ambiguo, el sistema deberá desplegar preguntas guiadas para precisar la opción técnica. & CAJ-02, Q-CJ03 & Escribir ``automático'' y revisar que pregunte hasta llegar a presostato, contactor o relé. \\ \hline
+RF-04 & Cuando se solicite asesoría en bombas, el sistema deberá pedir los datos de succión, altura, distribución, consumo, volumen y HP. & CAJ-01, OBS-01 & Pedir asesoría para una bomba y revisar que salgan los seis datos. \\ \hline
+RF-05 & Cuando el vendedor consulte un producto, el sistema deberá mostrar su modelo, HP, dimensiones y especificaciones de catálogo. & CAJ-02, Q-CJ02 & Abrir 10 productos y comparar modelo, HP y medidas con el catálogo del fabricante. \\ \hline
+RF-06 & Cuando falte el calibre en una consulta de cables, el sistema deberá solicitarlo antes de confirmar el artículo. & Q-CJ10, Q-CL09 & Buscar ``cable'' sin calibre y revisar que no deje confirmar hasta ponerlo. \\ \hline
+RF-07 & Cuando el vendedor seleccione un artículo, el sistema deberá sugerir productos complementarios, sujetos a la confirmación del vendedor. & OBS-01, Q-CJ07, Q-CL11 & Elegir una bomba y revisar que salgan complementos y que ninguno entre a la venta sin aceptarlo. \\ \hline
+RF-08 & Cuando no exista stock del artículo solicitado, el sistema deberá presentar productos con características técnicas equivalentes. & CAJ-02, Q-CL10 & Dejar un producto en cero, buscarlo y revisar que salgan equivalentes con sus características. \\ \hline
+RF-09 & El sistema deberá impedir la asignación automática de productos sustitutos sin la confirmación del vendedor. & CAJ-01, ADM-01, RE-02 & Con un producto agotado, revisar que el sistema no lo cambie hasta que se confirme. \\ \hline
+RF-10 & Cuando un producto esté agotado, el sistema deberá permitir registrar un pedido con entrega en 24 a 48 horas y un anticipo opcional del 50~\%. & ADM-01, Q-CJ11 & Registrar un pedido de \$80 con anticipo y otro sin anticipo: el primero debe marcar \$40, y los dos, entrega en 24 a 48 horas. \\ \hline
+RF-11 & El sistema deberá permitir registrar ventas en mostrador seleccionando productos, cantidades y cliente. & CAJ-01, OBS-01 & Registrar una venta con dos productos y un cliente, volver a abrirla y revisar que todo esté igual. \\ \hline
 RF-12 & Cuando el vendedor registre una proforma, el sistema deberá generarla con los productos, las cantidades, el precio según el tipo de cliente (final, integrador o especial), la fecha, el nombre del cliente, el total y los días de validez, sin descontar existencias. & CAJ-01, ADM-01. Fecha, nombre, total y validez: propuesta del grupo & Generar una proforma y revisar que tenga todos los datos y que la existencia no cambie. \\ \hline
+RF-13 & El sistema deberá aplicar la lista de precios del tipo de cliente (final, integrador o especial). & ADM-01, Q-CJ12 & Cotizar el mismo producto a los tres tipos de cliente y comparar cada precio con su lista. \\ \hline
 RF-14 & Cuando el vendedor consulte un producto, el sistema deberá mostrar la cantidad disponible para la venta con su unidad de despacho. & ADM-01, Q-AD01, INV-01 & Consultar un producto que se vende por metros y otro por unidades. \\ \hline
+RF-15 & Cuando se realice una operación de inventario, el sistema deberá registrar el ingreso o el egreso vinculado a ella. & ADM-01 & Con 20 unidades, ingresar 10 y vender 3: deben quedar 27 y dos movimientos guardados. \\ \hline
+RF-16 & El sistema deberá permitir la conciliación manual entre las existencias registradas y el conteo físico en percha. & ADM-01, Q-AD03 & Con 15 en el sistema y 13 contadas, registrar el conteo: debe quedar en 13 y guardarse el ajuste. \\ \hline
 RF-17 & Cuando el propietario consulte las ventas de un cliente, el sistema deberá mostrar su historial de compras y el valor que se le ha facturado. & ADM-01, Q-AD10 & Comparar el reporte con las ventas registradas de un cliente. \\ \hline
+RF-20 & Cuando la IA genere una recomendación, el sistema deberá etiquetarla como sugerencia de apoyo revisable por el personal. & Q-AD08, Q-CJ08, Q-CL08 & Pedir varias sugerencias y revisar que todas digan que lo son y se puedan aceptar o descartar. \\ \hline
 RF-21 & Si el código digitado no existe, el sistema deberá avisar que no lo encontró y permitir corregirlo o buscar por nombre. & Propuesta del grupo & Digitar un código que no existe y revisar el aviso y las dos opciones. \\ \hline
 RF-22 & Cuando el vendedor confirme una proforma, el sistema deberá enviarla a la impresora de oficina del local. & CAJ-01, ADM-01, RE-04. Momento de impresión: propuesta del grupo & Confirmar una proforma y revisar que se imprima. \\ \hline
 RF-23 & Cuando la gerente o el propietario consulte la rotación de un mes, el sistema deberá mostrar cuánto se movió cada producto y cuáles llevan meses sin venderse. & ADM-01 & Comparar el reporte con los movimientos registrados del mes. \\ \hline
