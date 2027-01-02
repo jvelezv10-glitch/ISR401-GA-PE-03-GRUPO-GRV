@@ -1,2 +1,15 @@
-\subsection{Ventas sin internet}
-\pendiente
+\subsection{Ventas sin internet (P-12)}
+
+\begin{center}
+\small
+\begin{tabular}{|L{2.9cm}|L{13.2cm}|}
+\hline
+\rowcolor{cabecera}\textbf{Atributo} & \textbf{RNF-01}\\ \hline
+Descripción & Mientras una sucursal no tenga internet, el sistema deberá permitirle vender con la última existencia guardada en su computadora, sin dejarla vender más de lo que tiene. Los otros locales verán esa existencia con el aviso ``sin conexión'' y no podrán comprometerla.\\ \hline
+Característica ISO/IEC 25010 & Fiabilidad, tolerancia a fallos: la sucursal de Mocache debe poder registrar ventas durante al menos 3 horas seguidas sin internet.\\ \hline
+Métrica & Horas seguidas vendiendo sin internet (mínimo 3) y ventas perdidas o repetidas al volver la conexión (0). Las 3 horas salen de Kerly: ``a veces una hora, a veces tres''. P-12 dice ``siempre'', y eso no se puede probar.\\ \hline
+Criterio de verificación & Repetir el incidente de la semilla (sección 7). A las 15:20 se corta el internet en Mocache, con 10 fundas. Kerly vende 8 y le quedan 2. A las 16:00 Nube intenta ofrecer las 10 en Valencia y el sistema no la deja. A las 17:45 vuelve el internet: los tres locales ven 2 y la venta aparece una sola vez, con la hora en que se hizo. Repetir con un corte de 3 horas.\\ \hline
+Desacuerdo & Kerly pide vender sin internet y Elvia no quiere que se venda lo que otro local ya comprometió (sección 11). Propuesta del grupo, sin decidir por la organización: lo que ya estaba apartado antes del corte le sale a Kerly como no disponible.\\ \hline
+Por confirmar & \textquestiondown{}Cuál ha sido el corte más largo? \textquestiondown{}Elvia acepta que nadie ofrezca lo de Mocache durante el corte? \textquestiondown{}Quién resuelve si algo no coincide y en cuántos minutos deben verse las ventas en los otros locales? \textquestiondown{}También se necesita recibir traslados y registrar roturas sin internet?\\ \hline
+\end{tabular}
+\end{center}
